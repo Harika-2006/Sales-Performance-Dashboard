@@ -44,6 +44,7 @@ Evaluated category contribution
 🖼️ Dashboard Preview
 <img width="1897" height="999" alt="Screenshot 2026-02-23 203407" src="https://github.com/user-attachments/assets/56fad8ac-5b03-4706-9f4d-2dbe4b711236" />
 <img width="1803" height="939" alt="Screenshot 2026-02-23 203548" src="https://github.com/user-attachments/assets/ca707ae5-7b35-4739-89bd-befac7561c7c" />
+<img width="502" height="511" alt="image" src="https://github.com/user-attachments/assets/85d9deea-8da3-4ecc-a59e-b33c2d397561" />
 
 ⭐ Project Highlights
 
